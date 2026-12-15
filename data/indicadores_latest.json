@@ -1,141 +1,141 @@
 {
-  "fecha_extraccion": "2026-12-08",
+  "fecha_extraccion": "2026-12-15",
   "total_indicadores": 43,
   "indicadores": [
     {
       "seccion": "General",
-      "indicador": "Para cotizaciones a pagar en diciembre 2026 (remuneraciones noviembre 2026)",
+      "indicador": "Para cotizaciones a pagar en enero 2027 (remuneraciones diciembre 2026)",
       "valor_raw": "Descargar",
       "valor": null,
       "tipo": "otro",
       "unidad": "CLP",
-      "fecha_extraccion": "2026-12-08"
+      "fecha_extraccion": "2026-12-15"
     },
     {
-      "seccion": "Expectativa de Vida: 0,71%",
+      "seccion": "General",
+      "indicador": "Al 31 de Diciembre del 2026:",
+      "valor_raw": "$ 41.678,50",
+      "valor": 41678.5,
+      "tipo": "monto",
+      "unidad": "CLP",
+      "fecha_extraccion": "2026-12-15"
+    },
+    {
+      "seccion": "General",
       "indicador": "Al 30 de Noviembre del 2026:",
       "valor_raw": "$ 41.439,89",
       "valor": 41439.89,
       "tipo": "monto",
       "unidad": "CLP",
-      "fecha_extraccion": "2026-12-08"
+      "fecha_extraccion": "2026-12-15"
     },
     {
-      "seccion": "Expectativa de Vida: 0,71%",
-      "indicador": "Al 31 de Octubre del 2026:",
-      "valor_raw": "$ 41.247,63",
-      "valor": 41247.63,
-      "tipo": "monto",
-      "unidad": "CLP",
-      "fecha_extraccion": "2026-12-08"
-    },
-    {
-      "seccion": "$ 41.247,63",
+      "seccion": "$ 41.439,89",
       "indicador": "Para afiliados a una AFP (90 UF):",
-      "valor_raw": "$ 3.729.590",
-      "valor": 3729590.0,
+      "valor_raw": "$ 3.751.065",
+      "valor": 3751065.0,
       "tipo": "monto",
       "unidad": "UF",
-      "fecha_extraccion": "2026-12-08"
+      "fecha_extraccion": "2026-12-15"
     },
     {
-      "seccion": "$ 41.247,63",
+      "seccion": "$ 41.439,89",
       "indicador": "Para afiliados al IPS (ex INP) (60 UF):",
-      "valor_raw": "$ 2.474.858",
-      "valor": 2474858.0,
+      "valor_raw": "$ 2.486.393",
+      "valor": 2486393.0,
       "tipo": "monto",
       "unidad": "UF",
-      "fecha_extraccion": "2026-12-08"
+      "fecha_extraccion": "2026-12-15"
     },
     {
-      "seccion": "$ 41.247,63",
+      "seccion": "$ 41.439,89",
       "indicador": "Para Seguro de Cesantía (135,2 UF):",
-      "valor_raw": "$ 5.602.673",
-      "valor": 5602673.0,
+      "valor_raw": "$ 5.634.933",
+      "valor": 5634933.0,
       "tipo": "monto",
       "unidad": "UF",
-      "fecha_extraccion": "2026-12-08"
+      "fecha_extraccion": "2026-12-15"
     },
     {
-      "seccion": "$ 5.602.673",
+      "seccion": "$ 5.634.933",
       "indicador": "AFP",
       "valor_raw": "TASA COTIZACIÓN AFP",
       "valor": null,
       "tipo": "otro",
       "unidad": "CLP",
-      "fecha_extraccion": "2026-12-08"
+      "fecha_extraccion": "2026-12-15"
     },
     {
-      "seccion": "$ 5.602.673",
+      "seccion": "$ 5.634.933",
       "indicador": "Cargo del Trabajador (*)",
       "valor_raw": "Cargo del Empleador",
       "valor": null,
       "tipo": "otro",
       "unidad": "CLP",
-      "fecha_extraccion": "2026-12-08"
+      "fecha_extraccion": "2026-12-15"
     },
     {
-      "seccion": "$ 5.602.673",
+      "seccion": "$ 5.634.933",
       "indicador": "Capital",
       "valor_raw": "11,44%",
       "valor": 11.44,
       "tipo": "porcentaje",
       "unidad": "%",
-      "fecha_extraccion": "2026-12-08"
+      "fecha_extraccion": "2026-12-15"
     },
     {
-      "seccion": "$ 5.602.673",
+      "seccion": "$ 5.634.933",
       "indicador": "Cuprum",
       "valor_raw": "11,44%",
       "valor": 11.44,
       "tipo": "porcentaje",
       "unidad": "%",
-      "fecha_extraccion": "2026-12-08"
+      "fecha_extraccion": "2026-12-15"
     },
     {
-      "seccion": "$ 5.602.673",
+      "seccion": "$ 5.634.933",
       "indicador": "Habitat",
       "valor_raw": "11,27%",
       "valor": 11.27,
       "tipo": "porcentaje",
       "unidad": "%",
-      "fecha_extraccion": "2026-12-08"
+      "fecha_extraccion": "2026-12-15"
     },
     {
-      "seccion": "$ 5.602.673",
+      "seccion": "$ 5.634.933",
       "indicador": "PlanVital",
       "valor_raw": "11,16%",
       "valor": 11.16,
       "tipo": "porcentaje",
       "unidad": "%",
-      "fecha_extraccion": "2026-12-08"
+      "fecha_extraccion": "2026-12-15"
     },
     {
-      "seccion": "$ 5.602.673",
+      "seccion": "$ 5.634.933",
       "indicador": "ProVida",
       "valor_raw": "11,45%",
       "valor": 11.45,
       "tipo": "porcentaje",
       "unidad": "%",
-      "fecha_extraccion": "2026-12-08"
+      "fecha_extraccion": "2026-12-15"
     },
     {
-      "seccion": "$ 5.602.673",
+      "seccion": "$ 5.634.933",
       "indicador": "Modelo",
       "valor_raw": "10,58%",
       "valor": 10.58,
       "tipo": "porcentaje",
       "unidad": "%",
-      "fecha_extraccion": "2026-12-08"
+      "fecha_extraccion": "2026-12-15"
     },
     {
-      "seccion": "$ 5.602.673",
+      "seccion": "$ 5.634.933",
       "indicador": "Uno",
       "valor_raw": "10,46%",
       "valor": 10.46,
       "tipo": "porcentaje",
       "unidad": "%",
-      "fecha_extraccion": "2026-12-08"
+      "fecha_extraccion": "2026-12-15"
     },
     {
       "seccion": "(**)",
@@ -144,7 +144,7 @@
       "valor": null,
       "tipo": "otro",
       "unidad": "CLP",
-      "fecha_extraccion": "2026-12-08"
+      "fecha_extraccion": "2026-12-15"
     },
     {
       "seccion": "(**)",
@@ -153,7 +153,7 @@
       "valor": null,
       "tipo": "otro",
       "unidad": "CLP",
-      "fecha_extraccion": "2026-12-08"
+      "fecha_extraccion": "2026-12-15"
     },
     {
       "seccion": "(**)",
@@ -162,7 +162,7 @@
       "valor": null,
       "tipo": "porcentaje",
       "unidad": "%",
-      "fecha_extraccion": "2026-12-08"
+      "fecha_extraccion": "2026-12-15"
     },
     {
       "seccion": "(**)",
@@ -171,7 +171,7 @@
       "valor": null,
       "tipo": "porcentaje",
       "unidad": "%",
-      "fecha_extraccion": "2026-12-08"
+      "fecha_extraccion": "2026-12-15"
     },
     {
       "seccion": "(**)",
@@ -180,7 +180,7 @@
       "valor": null,
       "tipo": "porcentaje",
       "unidad": "%",
-      "fecha_extraccion": "2026-12-08"
+      "fecha_extraccion": "2026-12-15"
     },
     {
       "seccion": "(**)",
@@ -189,79 +189,79 @@
       "valor": null,
       "tipo": "porcentaje",
       "unidad": "%",
-      "fecha_extraccion": "2026-12-08"
+      "fecha_extraccion": "2026-12-15"
     },
     {
       "seccion": "(**)",
       "indicador": "Tope Mensual (50 UF):",
-      "valor_raw": "$ 2.071.995",
-      "valor": 2071995.0,
+      "valor_raw": "$ 2.083.925",
+      "valor": 2083925.0,
       "tipo": "monto",
       "unidad": "UF",
-      "fecha_extraccion": "2026-12-08"
+      "fecha_extraccion": "2026-12-15"
     },
     {
       "seccion": "(**)",
       "indicador": "Tope Anual (600 UF):",
-      "valor_raw": "$ 24.863.934",
-      "valor": 24863934.0,
+      "valor_raw": "$ 25.007.100",
+      "valor": 25007100.0,
       "tipo": "monto",
       "unidad": "UF",
-      "fecha_extraccion": "2026-12-08"
+      "fecha_extraccion": "2026-12-15"
     },
     {
-      "seccion": "$ 24.863.934",
+      "seccion": "$ 25.007.100",
       "indicador": "Tope Anual (900 UF):",
-      "valor_raw": "$ 37.295.901",
-      "valor": 37295901.0,
+      "valor_raw": "$ 37.510.650",
+      "valor": 37510650.0,
       "tipo": "monto",
       "unidad": "UF",
-      "fecha_extraccion": "2026-12-08"
+      "fecha_extraccion": "2026-12-15"
     },
     {
-      "seccion": "$ 37.295.901",
-      "indicador": "Noviembre 2026",
-      "valor_raw": "$ 72.440",
-      "valor": 72440.0,
+      "seccion": "$ 37.510.650",
+      "indicador": "Diciembre 2026",
+      "valor_raw": "$ 72.802",
+      "valor": 72802.0,
       "tipo": "monto",
       "unidad": "CLP",
-      "fecha_extraccion": "2026-12-08"
+      "fecha_extraccion": "2026-12-15"
     },
     {
-      "seccion": "$ 869.280",
+      "seccion": "$ 873.624",
       "indicador": "Trab. Dependientes e Independientes:",
       "valor_raw": "$ 553.553",
       "valor": 553553.0,
       "tipo": "monto",
       "unidad": "CLP",
-      "fecha_extraccion": "2026-12-08"
+      "fecha_extraccion": "2026-12-15"
     },
     {
-      "seccion": "$ 869.280",
+      "seccion": "$ 873.624",
       "indicador": "Menores de 18 y Mayores de 65:",
       "valor_raw": "$ 412.938",
       "valor": 412938.0,
       "tipo": "monto",
       "unidad": "CLP",
-      "fecha_extraccion": "2026-12-08"
+      "fecha_extraccion": "2026-12-15"
     },
     {
-      "seccion": "$ 869.280",
+      "seccion": "$ 873.624",
       "indicador": "Trabajadores de Casa Particular:",
       "valor_raw": "$ 553.553",
       "valor": 553553.0,
       "tipo": "monto",
       "unidad": "CLP",
-      "fecha_extraccion": "2026-12-08"
+      "fecha_extraccion": "2026-12-15"
     },
     {
-      "seccion": "$ 869.280",
+      "seccion": "$ 873.624",
       "indicador": "Para fines no remuneracionales:",
       "valor_raw": "$ 356.815",
       "valor": 356815.0,
       "tipo": "monto",
       "unidad": "CLP",
-      "fecha_extraccion": "2026-12-08"
+      "fecha_extraccion": "2026-12-15"
     },
     {
       "seccion": "$ 356.815",
@@ -270,7 +270,7 @@
       "valor": 90.0,
       "tipo": "porcentaje",
       "unidad": "%",
-      "fecha_extraccion": "2026-12-08"
+      "fecha_extraccion": "2026-12-15"
     },
     {
       "seccion": "$ 356.815",
@@ -279,7 +279,7 @@
       "valor": 71.0,
       "tipo": "porcentaje",
       "unidad": "%",
-      "fecha_extraccion": "2026-12-08"
+      "fecha_extraccion": "2026-12-15"
     },
     {
       "seccion": "$ 356.815",
@@ -288,7 +288,7 @@
       "valor": 1.79,
       "tipo": "porcentaje",
       "unidad": "%",
-      "fecha_extraccion": "2026-12-08"
+      "fecha_extraccion": "2026-12-15"
     },
     {
       "seccion": "1,79%",
@@ -297,7 +297,7 @@
       "valor": null,
       "tipo": "porcentaje",
       "unidad": "%",
-      "fecha_extraccion": "2026-12-08"
+      "fecha_extraccion": "2026-12-15"
     },
     {
       "seccion": "1,79%",
@@ -306,7 +306,7 @@
       "valor": null,
       "tipo": "porcentaje",
       "unidad": "%",
-      "fecha_extraccion": "2026-12-08"
+      "fecha_extraccion": "2026-12-15"
     },
     {
       "seccion": "2,8% R.I.",
@@ -315,7 +315,7 @@
       "valor": null,
       "tipo": "otro",
       "unidad": "CLP",
-      "fecha_extraccion": "2026-12-08"
+      "fecha_extraccion": "2026-12-15"
     },
     {
       "seccion": "2,8% R.I.",
@@ -324,7 +324,7 @@
       "valor": null,
       "tipo": "otro",
       "unidad": "CLP",
-      "fecha_extraccion": "2026-12-08"
+      "fecha_extraccion": "2026-12-15"
     },
     {
       "seccion": "2,8% R.I.",
@@ -333,7 +333,7 @@
       "valor": 4.0,
       "tipo": "porcentaje",
       "unidad": "%",
-      "fecha_extraccion": "2026-12-08"
+      "fecha_extraccion": "2026-12-15"
     },
     {
       "seccion": "2,8% R.I.",
@@ -342,7 +342,7 @@
       "valor": 2.0,
       "tipo": "porcentaje",
       "unidad": "%",
-      "fecha_extraccion": "2026-12-08"
+      "fecha_extraccion": "2026-12-15"
     },
     {
       "seccion": "1% R.I.",
@@ -351,7 +351,7 @@
       "valor": null,
       "tipo": "otro",
       "unidad": "CLP",
-      "fecha_extraccion": "2026-12-08"
+      "fecha_extraccion": "2026-12-15"
     },
     {
       "seccion": "1% R.I.",
@@ -360,7 +360,7 @@
       "valor": 22601.0,
       "tipo": "monto",
       "unidad": "CLP",
-      "fecha_extraccion": "2026-12-08"
+      "fecha_extraccion": "2026-12-15"
     },
     {
       "seccion": "1% R.I.",
@@ -369,7 +369,7 @@
       "valor": 13870.0,
       "tipo": "monto",
       "unidad": "CLP",
-      "fecha_extraccion": "2026-12-08"
+      "fecha_extraccion": "2026-12-15"
     },
     {
       "seccion": "1% R.I.",
@@ -378,7 +378,7 @@
       "valor": 4382.0,
       "tipo": "monto",
       "unidad": "CLP",
-      "fecha_extraccion": "2026-12-08"
+      "fecha_extraccion": "2026-12-15"
     },
     {
       "seccion": "1% R.I.",
@@ -387,7 +387,7 @@
       "valor": null,
       "tipo": "otro",
       "unidad": "CLP",
-      "fecha_extraccion": "2026-12-08"
+      "fecha_extraccion": "2026-12-15"
     }
   ]
 }
